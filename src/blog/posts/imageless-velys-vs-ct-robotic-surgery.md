@@ -339,7 +339,7 @@ pageSchema: |
   <div style="background: #fff8e1; border: 1px solid #ffe082; border-radius: 8px; padding: 18px 20px; margin: 36px 0;">
     <p style="margin: 0 0 8px; font-weight: 700; color: #0a3d62;">📖 Related Guides from DHS Hospital:</p>
     <ul style="margin: 0; padding-left: 20px; line-height: 2;">
-      <li><a href="/blog/knee-replacement-cost-ahmedabad/" style="color: #1a6fc4; font-weight: 600;">Knee Replacement Cost in Ahmedabad: Complete Breakdown</a></li>
+      <li><a href="/cost-insurance-guide-knee-replacement-ahmedabad/" style="color: #1a6fc4; font-weight: 600;">Knee Replacement Cost &amp; Insurance Guide</a></li>
       <li><a href="/blog/cashless-insurance-robotic-knee-replacement-gujarat/" style="color: #1a6fc4; font-weight: 600;">How to Claim Cashless Insurance for Robotic Knee Replacement in Gujarat</a></li>
       <li><a href="/blog/robotic-knee-replacement-recovery-timeline-ahmedabad/" style="color: #1a6fc4; font-weight: 600;">Walking Within 24 Hours: Real Recovery Timeline After Robotic Knee Replacement</a></li>
     </ul>
