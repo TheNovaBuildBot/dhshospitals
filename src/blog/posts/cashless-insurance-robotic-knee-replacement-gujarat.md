@@ -421,7 +421,7 @@ pageSchema: |
   <!-- CROSS-LINK -->
   <div style="background:#f4f8fd; border:1px solid #d0e3f7; border-radius:8px; padding:16px 22px; margin-bottom:36px;">
     <p style="margin:0; font-size:0.93rem; color:#555;">📖 <strong>Related Reading:</strong>
-      <a href="/blog/knee-replacement-cost-ahmedabad/" style="color:#1a6fc4; text-decoration:none; font-weight:600;">Knee Replacement Cost in Ahmedabad: Complete Breakdown</a>
+      <a href="/cost-insurance-guide-knee-replacement-ahmedabad/" style="color:#1a6fc4; text-decoration:none; font-weight:600;">Knee Replacement Cost &amp; Insurance Guide</a>
       &nbsp;|&nbsp;
       <a href="/blog/robotic-knee-replacement-recovery-timeline-ahmedabad/" style="color:#1a6fc4; text-decoration:none; font-weight:600;">Recovery Timeline: Walking in 24 Hours After Robotic Knee Replacement</a>
     </p>

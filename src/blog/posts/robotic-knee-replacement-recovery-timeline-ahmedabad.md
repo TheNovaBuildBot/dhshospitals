@@ -433,7 +433,7 @@ pageSchema: |
     <p style="margin:0; font-size:0.93rem; color:#555;">📖 <strong>Related Reading:</strong>
       <a href="/blog/imageless-velys-vs-ct-robotic-surgery/" style="color:#1a6fc4; text-decoration:none; font-weight:600;">Imageless vs CT-Scan Robotic Surgery: Why VELYS Leads</a>
       &nbsp;|&nbsp;
-      <a href="/blog/knee-replacement-cost-ahmedabad/" style="color:#1a6fc4; text-decoration:none; font-weight:600;">Knee Replacement Cost in Ahmedabad: Complete Breakdown</a>
+      <a href="/cost-insurance-guide-knee-replacement-ahmedabad/" style="color:#1a6fc4; text-decoration:none; font-weight:600;">Knee Replacement Cost &amp; Insurance Guide</a>
       &nbsp;|&nbsp;
       <a href="/blog/cashless-insurance-robotic-knee-replacement-gujarat/" style="color:#1a6fc4; text-decoration:none; font-weight:600;">Cashless Insurance for Robotic Knee Replacement in Gujarat</a>
     </p>
