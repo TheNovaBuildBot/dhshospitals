@@ -6,7 +6,9 @@ const PAGE_REDIRECTS = {
   "/departments/icu": "/departments/icu-critical-care/",
   "/departments/icu/": "/departments/icu-critical-care/",
   "/orthopedic-hospital-ahmedabad": "/orthopedic-care-ahmedabad/",
-  "/orthopedic-hospital-ahmedabad/": "/orthopedic-care-ahmedabad/"
+  "/orthopedic-hospital-ahmedabad/": "/orthopedic-care-ahmedabad/",
+  "/blog/knee-replacement-cost-ahmedabad": "/cost-insurance-guide-knee-replacement-ahmedabad/",
+  "/blog/knee-replacement-cost-ahmedabad/": "/cost-insurance-guide-knee-replacement-ahmedabad/"
 };
 
 export default {
