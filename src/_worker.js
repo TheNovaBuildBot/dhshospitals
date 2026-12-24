@@ -26,6 +26,34 @@ export default {
       return Response.redirect(url.toString(), 301);
     }
 
+    // Keep the staging *.pages.dev deployment out of search/AI indexes so
+    // citations and ranking signals resolve to the production www domain
+    // instead of leaking to the preview URL.
+    if (url.hostname.endsWith(".pages.dev")) {
+      if (url.pathname === "/robots.txt") {
+        return new Response("User-agent: *\nDisallow: /\n", {
+          headers: { "content-type": "text/plain; charset=utf-8" }
+        });
+      }
+
+      const assetResponse = await env.ASSETS.fetch(request);
+      const headers = new Headers(assetResponse.headers);
+      headers.set("X-Robots-Tag", "noindex, nofollow");
+
+      const contentType = headers.get("content-type") || "";
+      if (contentType.includes("text/html")) {
+        return new HTMLRewriter()
+          .on("head", {
+            element(el) {
+              el.append('<meta name="robots" content="noindex, nofollow">', { html: true });
+            }
+          })
+          .transform(new Response(assetResponse.body, { status: assetResponse.status, headers }));
+      }
+
+      return new Response(assetResponse.body, { status: assetResponse.status, headers });
+    }
+
     return env.ASSETS.fetch(request);
   }
 };
