@@ -32,6 +32,18 @@ eleventyComputed:
         "name": "DHS Multispecialty Hospital",
         "url": "https://www.dhshospitals.com/",
         "telephone": "+91 9081610444",
+        {% if doc.slug == "doctor-hardik" %}"award": "Best Multispecialty Hospital in Ahmedabad",
+        "hasCredential": {
+          "@type": "EducationalOccupationalCredential",
+          "name": "NABH Accreditation",
+          "credentialCategory": "Hospital Accreditation",
+          "dateCreated": "2024"
+        },
+        "additionalProperty": [
+          { "@type": "PropertyValue", "name": "Licensed beds", "value": 60 },
+          { "@type": "PropertyValue", "name": "VELYS robotic knee replacements performed", "value": "1,000+" },
+          { "@type": "PropertyValue", "name": "Reported success rate, robotic knee programme", "value": "95%-97%" }
+        ],{% endif %}
         "address": {
           "@type": "PostalAddress",
           "streetAddress": "18 Sunrise Park Society, Vastrapur Lake - Drive in Link Road",

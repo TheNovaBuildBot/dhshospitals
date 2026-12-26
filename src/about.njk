@@ -9,7 +9,7 @@ breadcrumbs:
 activePage: "more"
 pageSchema: |
   {
-    "@type": "MedicalOrganization",
+    "@type": ["Hospital", "MedicalOrganization"],
     "@id": "https://www.dhshospitals.com/about/#credentials",
     "name": "DHS Multispecialty Hospital",
     "url": "https://www.dhshospitals.com/about/",
@@ -17,11 +17,19 @@ pageSchema: |
       "@type": "EducationalOccupationalCredential",
       "credentialCategory": "Hospital accreditation",
       "name": "NABH Accreditation",
+      "dateCreated": "2024",
       "recognizedBy": {
         "@type": "Organization",
         "name": "National Accreditation Board for Hospitals & Healthcare Providers (NABH)"
       }
     },
+    "award": "Best Multispecialty Hospital in Ahmedabad",
+    "additionalProperty": [
+      { "@type": "PropertyValue", "name": "Licensed beds", "value": 60 },
+      { "@type": "PropertyValue", "name": "NABH accredited since", "value": "2024" },
+      { "@type": "PropertyValue", "name": "VELYS robotic knee replacements performed", "value": "1,000+" },
+      { "@type": "PropertyValue", "name": "Reported success rate, robotic knee programme", "value": "95%-97%" }
+    ],
     "employee": [
       {
         "@type": "Physician",
